@@ -1,24 +1,24 @@
 class Csvql < Formula
   desc "Ultra-fast SQL query engine for CSV files with SIMD parsing and parallel execution"
   homepage "https://github.com/melihbirim/csvql"
-  version "3.2.0"
+  version "3.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/melihbirim/csvql/releases/download/v3.2.0/csvql-macos-aarch64.tar.gz"
-      sha256 "97a54bf2831ce1b2b82280ca985f545a6e060a3bcd05f7a78e2a21f55dc8a969"
+      url "https://github.com/melihbirim/csvql/releases/download/v3.3.0/csvql-macos-aarch64.tar.gz"
+      sha256 "99be99fe107406f6e07b216013e0bae318210dd25eacd823e237a6e51456aef5"
     end
     on_intel do
-      url "https://github.com/melihbirim/csvql/releases/download/v3.2.0/csvql-macos-x86_64.tar.gz"
-      sha256 "d91b24bc2ccb599e37485fce178c44a9e642c49c0008e79b5adcb72891a33ead"
+      url "https://github.com/melihbirim/csvql/releases/download/v3.3.0/csvql-macos-x86_64.tar.gz"
+      sha256 "07ff98656d0e5b99130088a90212e5b34b61b126a73a0d08719a09b09e47259b"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/melihbirim/csvql/releases/download/v3.2.0/csvql-linux-x86_64.tar.gz"
-      sha256 "6a1aa63c701cde8820a7437e7346295a4f792054c827e4d99aac7f09c2c3a9a8"
+      url "https://github.com/melihbirim/csvql/releases/download/v3.3.0/csvql-linux-x86_64.tar.gz"
+      sha256 "2edcb95ab86a36b940b5391d732f64c5ed0a72e4897c9bb6f76c7bd5995e6ff3"
     end
   end
 
